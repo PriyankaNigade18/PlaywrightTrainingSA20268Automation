@@ -1,0 +1,7 @@
+To Run Javascript Code through terminal
+---------------------------------------
+\JavascriptTForPlaywrightSA20268> cd JsBasics
+JavascriptTForPlaywrightSA20268\JsBasics> node P001_FirstCode
+Hello EveryOne
+Welcome to learn Javascript
+ 
