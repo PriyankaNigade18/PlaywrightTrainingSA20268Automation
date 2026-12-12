@@ -230,7 +230,16 @@ console.log(typeof maxSafeIntNumber);//bigint
 let num2=90n;
 console.log(num2);//90n
 console.log(typeof num2);//number--->bigint
-
+/*
+//BigInt Calculations
+let n1=100n;
+console.log(typeof n1);
+let n2=100;
+console.log(typeof n2);
+let res=n1+n2;//TypeError: Cannot mix BigInt and other types, use explicit conversions
+console.log(res);
+console.log(typeof res);
+*/
 console.log("-------Symbol type-------");
 /*
 Symbol
@@ -322,3 +331,71 @@ console.log(person);//{ id: 101 }
 
 // person.id=null;
 // console.log(person);//{ id: null }
+
+console.log("-------------------");
+
+let profile1=Symbol("QA");
+console.log(profile1);//Symbol(QA)
+console.log(typeof profile1);//symbol
+
+let employee={
+  empName:'Sarang',
+  empId:687687
+}
+
+console.log(employee);
+console.log(typeof employee);//object
+
+//application1:(Hr) here I wanted to assign PId=101
+employee.pid=101;
+
+//application2 (Payroll) here I wanted to assign PId=201
+employee.pid=201;
+
+console.log(employee);
+//Symbol type will solve this problem : symbole type will create unique properties for same object
+let hrAppID=Symbol("pid");//key1
+let payrollAppId=Symbol("pid");//key2
+
+//Syntax to assign symbol type value /to extract values from symbol type variable :objectName[variableName]
+employee[hrAppID]=101;
+employee[payrollAppId]=201;
+
+console.log(employee);
+
+console.log(employee[payrollAppId]);//201
+console.log(employee[hrAppID]);//101
+console.log(employee.hrAppID);//undefined
+console.log("----------------");
+
+let student1={
+  fname:"Kavitha",
+  subject:"Testing"
+}
+
+
+let student2={
+  fname:"Kiran",
+  subject:"Testing"
+}
+
+console.log(student1);
+console.log(student2);
+
+//Allocate some unique id to these students
+let studentId=Symbol("id");//unique key
+
+student1[studentId]=111;
+student2[studentId]=222;
+
+console.log(student1);
+console.log(student2);
+
+student2[studentId]=105;
+
+console.log(student2);
+
+
+
+
+
