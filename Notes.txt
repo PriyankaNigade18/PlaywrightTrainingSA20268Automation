@@ -5,3 +5,16 @@ JavascriptTForPlaywrightSA20268\JsBasics> node P001_FirstCode
 Hello EveryOne
 Welcome to learn Javascript
  
+
+ After Completion of your assignments
+ ========================================
+ 1.git add .
+ 2.git commit -m "msg"
+ 3.git push
+
+
+pull
+===========
+
+
+ 
