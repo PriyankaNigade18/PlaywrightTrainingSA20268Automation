@@ -9,6 +9,19 @@ Hoisting
 hoisted but they never initializied during creation phase , they remain inside TDZ so 
 before initilization we you call you will get Reference error
 
+var
+Variables declared using var are hoisted.
+They are initialized with undefined.
+Therefore, we can access them before their declaration
+in the code, but their value will be undefined.
+
+let and const
+Variables declared using let and const are also hoisted.
+However, they are NOT initialized during the creation phase.
+They remain in the Temporal Dead Zone (TDZ) until their
+declaration is evaluated.
+Accessing them before initialization results in a
+ReferenceError.
 
 What is the Temporal Dead Zone (TDZ)? 
 The Temporal Dead Zone (TDZ) is the time between when a variable 
